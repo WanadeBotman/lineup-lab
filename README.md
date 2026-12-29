@@ -5,6 +5,8 @@
   Clients pick a cut, a barber and a free slot. Barbers see the day's book on a PIN-protected page.
 </p>
 
+<p align="center"><strong><a href="https://the-lineup-lab.netlify.app">Live site: the-lineup-lab.netlify.app</a></strong></p>
+
 ![The Lineup Lab home page](docs/screenshot-home.png)
 
 > The Lineup Lab is a made-up shop in Brakpan, Ekurhuleni. It's a portfolio project: the bookings are real and stored on the server, but nobody will be there to cut your hair.
